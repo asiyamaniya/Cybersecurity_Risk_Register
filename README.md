@@ -75,6 +75,8 @@ Developed a 5×5 risk assessment matrix in Excel to visualize the relationship b
 
 ## Project Files
 
+- [Cybersecurity Risk Register (PDF)](Cybersecurity%20Risk%20Register.pdf)
+- [Cybersecurity Risk Matrix (PDF)](Cybersecurity%20Risk%20Matrix.pdf)
 
 
 ## Disclaimer
